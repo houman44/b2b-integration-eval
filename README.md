@@ -303,3 +303,7 @@ results/            raw outputs of every run (one JSON file per trial) and summa
 transcripts/        readable transcripts of selected release trials
 run_*.py            harnesses for each mode; run_all.py runs everything
 ```
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
